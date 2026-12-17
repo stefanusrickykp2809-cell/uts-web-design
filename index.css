@@ -1,0 +1,142 @@
+.profil {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    max-width: 1000px;
+    gap: 28px;
+    background-color: var(--jp-surface);
+    border: 1px solid var(--jp-line);
+    border-radius: 18px;
+    padding: 24px;
+}
+
+#img_profil {
+    width: 100%;
+    max-width: 360px;
+    height: auto;
+    border-radius: 14px;
+    border: 2px solid var(--jp-accent);
+    object-fit: cover;
+}
+
+#txt_profil {
+    font-size: 17px;
+    line-height: 1.75;
+    text-align: justify;
+    color: var(--jp-ink);
+    width: 100%;
+    min-width: 0;
+}
+
+#keahlian {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: stretch;
+    gap: 36px;
+    width: 100%;
+    max-width: 1000px;
+}
+
+#skill {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    border-radius: 18px;
+    border: 1.5px solid var(--jp-accent);
+    background-color: var(--jp-surface);
+    color: var(--jp-ink);
+    padding: 24px 20px;
+    gap: 20px;
+    width: 100%;
+    max-width: 400px;
+    min-height: 480px;
+}
+
+#skill h2 {
+    font-weight: 600;
+    color: var(--jp-ink);
+    margin-bottom: 10px;
+}
+
+#img_keahlian {
+    width: 100%;
+    max-width: 200px;
+    height: auto;
+    object-fit: contain;
+    border-radius: 12px;
+    flex-shrink: 0;
+}
+
+#skill #box2 {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 14px;
+}
+
+#skill #box2 h2 {
+    width: 100%;
+    text-align: center;
+    font-weight: 600;
+    color: var(--jp-ink);
+}
+
+#skill #img_keahlian {
+    width: 220px;
+    aspect-ratio: 4 / 3;
+    height: auto;
+    object-fit: contain;
+    background-color: #FFFFFF;
+    padding: 10px;
+    border-radius: 12px;
+    border: 1px solid var(--jp-line);
+    flex-shrink: 0;
+}
+
+body.dark-mode #skill #img_keahlian {
+    background-color: #EFE9DF;
+}
+
+#garis_keahlian {
+    height: 160px;
+    border-left: 1px solid var(--jp-line);
+}
+
+#txt_keahlian {
+    font-size: 16px;
+    line-height: 1.65;
+    max-width: 750px;
+    text-align: center;
+    color: var(--jp-muted);
+}
+
+#pengalaman {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    max-width: 1000px;
+    gap: 16px;
+}
+
+@media screen and (max-width: 768px) {
+    .profil {
+        flex-direction: column;
+        text-align: center;
+        padding: 18px;
+    }
+
+    #txt_profil {
+        text-align: left;
+    }
+
+    #garis_keahlian {
+        display: none;
+    }
+}
